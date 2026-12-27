@@ -1,5 +1,6 @@
 Hi, I'm Sedin 👋  
 Python Automation Specialist | AI & ETL Pipelines  
+
 Also building **defensive Python + Linux tools** in public: log analysis, file integrity, and a local Mini-SIEM with an HTML client report.
 
 I eliminate manual admin work by building one-command systems that turn messy data into structured results.
