@@ -1,7 +1,6 @@
 Hi, I'm Sedin 👋  
 Python Automation Specialist | AI & ETL Pipelines  
-
-Also building **defensive Python + Linux tools** in public: log analysis and file integrity.
+Also building **defensive Python + Linux tools** in public: log analysis, file integrity, and a local Mini-SIEM with an HTML client report.
 
 I eliminate manual admin work by building one-command systems that turn messy data into structured results.
 
@@ -23,9 +22,14 @@ Automation & ETL: Pandas • Playwright • Selenium • BeautifulSoup
 
 Databases: PostgreSQL • SQLite
 
-Tools: Git • Linux • Cursor
+Tools: Git • Linux • Cursor • SQLite
 
 📌 Featured Projects
+🛡️ Defensive tools (lab, in public)
+- [linux-log-agent](https://github.com/a-sehic-dev/linux-log-agent) — parse Linux logs into SQLite and print an incident report
+- [file-integrity-monitor](https://github.com/a-sehic-dev/file-integrity-monitor) — SHA-256 baseline, then detect changed / added / removed files
+- [mini-siem-python](https://github.com/a-sehic-dev/mini-siem-python) — local log agent, burst detection, HTML report (not a production SIEM)
+- 
 🔹 E-Commerce Revenue Intelligence System (ETL Focus)
 Processed $3.8M+ in business data to identify profit leakage and inventory risks using large-scale automation workflows.
 
